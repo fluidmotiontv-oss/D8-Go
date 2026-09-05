@@ -1,0 +1,8 @@
+{
+  "name": "Dragon 9 Framework",
+  "description": "Fluid Motion Ecosystem: Core infrastructure, temporal math engine, 3D web theater, media suite, and commercial engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

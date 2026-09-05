@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-d9-obsidian: #09090b;
+  --color-d9-cyan: #00e5ff;
+  --color-d9-magenta: #ff0055;
+  --color-d9-neon-blue: #0044ff;
+}
+
+@layer utilities {
+  /* Fluid Motion - Glassmorphism Panels */
+  .glass-theater {
+    @apply bg-d9-obsidian/80 backdrop-blur-xl border border-white/10;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+  }
+
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 transition-all duration-300;
+  }
+
+  .glass-panel-cyan {
+    @apply bg-white/5 backdrop-blur-md border border-d9-cyan/40 transition-all duration-300;
+    box-shadow: inset 0 0 20px rgba(0, 229, 255, 0.05);
+  }
+
+  .glass-panel-magenta {
+    @apply bg-white/5 backdrop-blur-md border border-d9-magenta/40 transition-all duration-300;
+    box-shadow: inset 0 0 20px rgba(255, 0, 85, 0.05);
+  }
+
+  /* Temporal Grid System (Scaled to 54-minute hour mathematics) */
+  .temporal-grid {
+    background-size: 54px 54px;
+    background-image: 
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  }
+
+  /* Cyberpunk Sharp Edge Styles */
+  .border-cyber {
+    border: 1px solid theme('colors.white/20');
+    box-shadow: 4px 4px 0px 0px rgba(0, 229, 255, 0.15);
+  }
+  
+  /* Text and FX */
+  .text-cyber-glow {
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+  }
+
+  .text-cyber-glitch {
+    text-shadow: 2px 0 0 theme('colors.d9-magenta'), -2px 0 0 theme('colors.d9-cyan');
+  }
+}
